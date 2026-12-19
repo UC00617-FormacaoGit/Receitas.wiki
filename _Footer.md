@@ -1,0 +1,1 @@
+https://github.com/UC00617-FormacaoGit/Receitas/wiki/Regras-do-Projeto
